@@ -1,20 +1,22 @@
 name: incus
 display_name: Incus
 description: Backup and restore Incus containers as browsable file-level snapshots.
+homepage: https://github.com/pata27/plakar-integration-incus
+license: ISC
 api_version: v1.1.0
-tier: community
+tier: third-party
 contact: mailto:antoine.dheygers@cryptoweb.fr
 connectors:
 - type: importer
   executable: incusImporter
-  homepage: https://github.com/PlakarKorp/integrations/tree/main/incus
+  homepage: https://github.com/pata27/plakar-integration-incus
   license: ISC
   protocols: [incus]
   validator: ./importer/schema.json
   class: compute
 - type: exporter
   executable: incusExporter
-  homepage: https://github.com/PlakarKorp/integrations/tree/main/incus
+  homepage: https://github.com/pata27/plakar-integration-incus
   license: ISC
   protocols: [incus]
   validator: ./exporter/schema.json

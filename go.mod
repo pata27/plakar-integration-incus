@@ -1,4 +1,4 @@
-module github.com/PlakarKorp/integrations/incus
+module github.com/pata27/plakar-integration-incus
 
 go 1.25.6
 

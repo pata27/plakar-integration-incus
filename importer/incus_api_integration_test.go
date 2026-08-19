@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/PlakarKorp/integrations/incus/internal/conn"
+	"github.com/pata27/plakar-integration-incus/internal/conn"
 )
 
 func TestIncusSourcePing(t *testing.T) {

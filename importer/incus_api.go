@@ -24,10 +24,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/PlakarKorp/integrations/incus/internal/conn"
 	incus "github.com/lxc/incus/v6/client"
 	"github.com/lxc/incus/v6/shared/api"
 	"github.com/lxc/incus/v6/shared/cancel"
+	"github.com/pata27/plakar-integration-incus/internal/conn"
 )
 
 type incusSource struct {

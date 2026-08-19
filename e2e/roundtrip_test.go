@@ -45,8 +45,8 @@ import (
 	incus "github.com/lxc/incus/v6/client"
 	"github.com/lxc/incus/v6/shared/api"
 
-	pexporter "github.com/PlakarKorp/integrations/incus/exporter"
-	pimporter "github.com/PlakarKorp/integrations/incus/importer"
+	pexporter "github.com/pata27/plakar-integration-incus/exporter"
+	pimporter "github.com/pata27/plakar-integration-incus/importer"
 )
 
 const socketPath = "/var/lib/incus/unix.socket"

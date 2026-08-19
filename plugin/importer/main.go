@@ -20,7 +20,7 @@ import (
 	"os"
 
 	sdk "github.com/PlakarKorp/go-kloset-sdk"
-	"github.com/PlakarKorp/integrations/incus/importer"
+	"github.com/pata27/plakar-integration-incus/importer"
 )
 
 func main() {

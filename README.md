@@ -30,8 +30,8 @@ apply. Use `incus export` for VMs.
 ## Installation
 
 ```bash
-git clone https://github.com/PlakarKorp/integration-incus
-cd integration-incus
+git clone https://github.com/pata27/plakar-integration-incus
+cd plakar-integration-incus
 make install       # builds both connectors, packages them, runs `plakar pkg add`
 ```
 

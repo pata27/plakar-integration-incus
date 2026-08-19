@@ -21,8 +21,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/PlakarKorp/integrations/incus/internal/conn"
 	incus "github.com/lxc/incus/v6/client"
+	"github.com/pata27/plakar-integration-incus/internal/conn"
 )
 
 type incusSink struct {
